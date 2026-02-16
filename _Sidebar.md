@@ -3,9 +3,9 @@
 * [[Naming Convention]]
 
 ### 🌍 영어 표현
-* [[Time vs Span vs Interval]]
+* [[Interval]]
 * [[Union vs Merge]]
-* [[시간표현]]
+* [[시간표현 비교표]]
 * [[duration]]
 
 ### 📖 git 용어 사전
