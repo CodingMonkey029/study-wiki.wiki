@@ -1,5 +1,5 @@
 ### 📖 용어 사전
-* [[Repository vs Catalog]]
+* [[Catalog vs Repository]]
 * [[Naming Convention]]
 
 ### 🌍 영어 표현
