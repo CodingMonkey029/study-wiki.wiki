@@ -1,4 +1,4 @@
-### 📖 용어 사전
+### 📖 programming 용어 사전
 * [[Catalog vs Repository]]
 * [[Naming Convention]]
 
