@@ -1,4 +1,4 @@
-# GITIGNORE
+## GITIGNORE
 - DICT_GITIGNORE_001: .gitignore는 해당 파일이 있는 디렉터리와 하위에만 적용(상위에는 영향 없음).
 
 .gitignore는 그 파일이 들어있는 폴더 + 그 안쪽 폴더들에만 효과가 있어요.
