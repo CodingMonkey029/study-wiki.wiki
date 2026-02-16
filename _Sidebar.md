@@ -6,3 +6,6 @@
 * [[Time vs Span vs Interval]]
 * [[Union vs Merge]]
 * [[시간표현]]
+
+### 📖 git 용어 사전
+* [[gitignore]]
