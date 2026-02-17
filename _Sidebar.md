@@ -10,3 +10,6 @@
 
 ### 📖 git 용어 사전
 * [[gitignore]]
+
+### 약물 변수 용어
+* [[medication glossary table]]
