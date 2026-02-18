@@ -10,3 +10,4 @@
 
 ### 📖 git 용어 사전
 * [[gitignore]]
+* [[git bash 터미널 명령어 모음]]
