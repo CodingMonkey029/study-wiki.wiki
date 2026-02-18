@@ -76,7 +76,7 @@ git log --all --decorate --pretty=format:"--------------------------------------
 
 ***
 
-### 해시랑 커밋 메시지, 출력해서 파일로. (항상 브랜치 표시, 체리피크 시 원본만 표시)
+### (수정필요) 해시랑 커밋 메시지, 출력해서 파일로. (항상 브랜치 표시, 체리피크 시 원본만 표시)
 
 ```git bash
 LC_ALL=ko_KR.UTF-8 git log --all --source --pretty=format:"----------------------------------------%nHash: %h%nBranch: %S%nDate: %ad%nSubject: %s%n%n%b" > all_commits_with_sources.txt
