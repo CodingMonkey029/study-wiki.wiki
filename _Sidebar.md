@@ -1,6 +1,6 @@
 ### 📖 programming 용어 사전
 * [[Catalog vs Repository]]
-* [[함수와 lookup]]  각 부위 명칭
+* [[함수와 lookup]] ―― 각 부위 명칭
 
 * [[Naming Convention]]
 
