@@ -94,3 +94,5 @@ git log --all --decorate --pretty=format:"--------------------------------------
 LC_ALL=ko_KR.UTF-8 git log --all --source --pretty=format:"----------------------------------------%nHash: %h%nBranch: %S%nDate: %ad%nSubject: %s%n%n%b" > all_commits_with_sources.txt
 
 ```
+
+(브랜치 갈라지기 전 공통 커밋은 main으로 나오는게 아니라, 터미널이 그 커밋을 제일 처음 발견한 분기명을 출력해버리는 문제 발생함. 분기 생성전 커밋에 분기이름 붙어있음)
