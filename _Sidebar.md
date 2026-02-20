@@ -12,4 +12,8 @@
 
 ### 📖 git 용어 사전
 * [[gitignore]]
-* [[git bash 터미널 명령어 모음]]
+
+### 💠 git bash 터미널 명령어 모음집
+* [[text 편집]]
+* [[commit history print]]
+* [[glt cleaning]]
