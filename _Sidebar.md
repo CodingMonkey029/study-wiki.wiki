@@ -9,6 +9,9 @@
 * [[Union vs Merge]]
 * [[시간표현 비교표]]
 * [[duration]]
+* [[Implementation 알맹이 구현]]
+* [[Overhaul 갈아엎음]]
+* [[Overhead 품이 많이 듬]]
 
 ### 📖 git 용어 사전
 * [[gitignore]]
