@@ -25,13 +25,18 @@ scope/브랜치 출처
 ### 모든 브랜치, 모든 커밋의 diff를 파일로 출력
 
 ```git bash
+
 export LC_ALL=ko_KR.UTF-8
 git log --all --full-history -p > total_diff.txt
+
 ```
 
+
 ```git bash
+
 export LC_ALL=ko_KR.UTF-8
 git log --all --full-history -p  --source --pretty=format:"%n================================================================%nHash:    %h%nBranch:  %S%nDATE:    %ad%nSUBJECT: %s%n================================================================" > total_diff.txt
+
 ```
 
 확실한 구분선: ===== 선을 그어 어디서부터 새 커밋의 diff가 시작되는지 눈에 띄게 만듭니다.
@@ -55,7 +60,9 @@ COMMIT HASH: %h를 통해 7자리 해시를 출력하고, %d로 브랜치명을 
 - 특정 단어가 포함된 모든 줄 삭제
 
 ```git bash
+
 sed -i '/검색할단어/d' 파일이름.확장자
+
 ```
 
 ***
@@ -63,15 +70,19 @@ sed -i '/검색할단어/d' 파일이름.확장자
 - 특정 범위 삭제 (예: 10~20행)
 
 ``` git bash
+
 sed -i '10,20d' 파일이름.확장자
+
 ```
 
 ***
 
 ### 해시랑 커밋 메시지, 출력해서 파일로. (헤드 바뀔때만 브랜치 표시)
 
-``git bash
+```git bash
+
 git log --all --decorate --pretty=format:"----------------------------------------%nHash: %h%nBranch: %d%nDate: %ad%nSubject: %s%n%n%b%n" > all_commits_with_branches.txt
+
 ```
 
 ***
@@ -79,5 +90,7 @@ git log --all --decorate --pretty=format:"--------------------------------------
 ### (수정필요) 해시랑 커밋 메시지, 출력해서 파일로. (항상 브랜치 표시, 체리피크 시 원본만 표시)
 
 ```git bash
+
 LC_ALL=ko_KR.UTF-8 git log --all --source --pretty=format:"----------------------------------------%nHash: %h%nBranch: %S%nDate: %ad%nSubject: %s%n%n%b" > all_commits_with_sources.txt
+
 ```
