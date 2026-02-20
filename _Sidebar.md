@@ -18,7 +18,7 @@
 * [[Implementation 알맹이 구현]]
 * [[Overhaul 갈아엎음]]
 * [[Overhead 품이 많이 듬]]
-
+* [[커밋 메시지용 필수 영어 표현 가이드]] -- feature, add, docs 에 사용
 
 ***
 
