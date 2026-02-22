@@ -29,6 +29,6 @@
 ***
 
 ### 💠 git bash 터미널 명령어 모음집
-* [[text 편집]]
+* [[text clean up]]
 * [[commit history print]]
 * [[glt cleaning]]
