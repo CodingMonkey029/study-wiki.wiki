@@ -1,8 +1,9 @@
-### 📖 programming 용어 사전
+### 💻 programming 용어 사전
 * [[Catalog vs Repository]]
 * [[함수와 lookup]] ―― 각 부위 명칭
 
 * [[Naming Convention]]
+* [[Command-Line Interface Tools (CLI Tools)]]
 
 ***
 
@@ -22,7 +23,7 @@
 
 ***
 
-### 📖 git 용어 사전
+### 🐱 git 용어 사전
 * [[gitignore]]
 
 
@@ -32,3 +33,8 @@
 * [[text clean up]]
 * [[commit history print]]
 * [[glt cleaning]]
+
+***
+
+### 🗔 Command-Line Utilities 사용
+* [[pandoc 사용법]]
