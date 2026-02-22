@@ -32,9 +32,9 @@
 ### 💠 git bash 터미널 명령어 모음집
 * [[text clean up]]
 * [[commit history print]]
-* [[glt cleaning]]
+* [[git cleaning]]
 
 ***
 
-### 🗔 Command-Line Utilities 사용
+### 🗔 CLI Utility 사용법
 * [[pandoc 사용법]]
