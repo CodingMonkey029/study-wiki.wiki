@@ -35,7 +35,7 @@ git log --all --full-history -p > total_diff.txt
 ```git bash
 
 export LC_ALL=ko_KR.UTF-8
-git log --all --full-history -p  --source --pretty=format:"%n================================================================%nHash:    %h%nBranch:  %S%nDATE:    %ad%nSUBJECT: %s%n================================================================" > total_diff.txt
+git log --all --full-history -p --pretty=format:"%n================================================================%nHash:    %h%nBranch:  %d%nDATE:    %ad%nSUBJECT: %s%n================================================================" > total_diff.txt
 
 ```
 
