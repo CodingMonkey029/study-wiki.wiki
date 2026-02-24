@@ -9,7 +9,7 @@
 
 ### 🌍 영어 표현
 * [[시간표현 비교표]]
-* [[Interval vs span]]
+* [[Interval vs Span]]
 * [[duration]]
 * [[period]]
 * [[Union vs Merge]]
