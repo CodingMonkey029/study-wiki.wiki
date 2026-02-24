@@ -12,7 +12,7 @@
 * [[Interval vs Span]]
 * [[duration]]
 * [[period]]
-* [[Union vs Merge]]
+* [[Sum vs Union(merge)]]
 ***
 
 ### 📟 커밋 메세지용 영어 표현
