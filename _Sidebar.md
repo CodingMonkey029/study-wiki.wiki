@@ -8,11 +8,11 @@
 ***
 
 ### 🌍 영어 표현
-* [[Interval]]
-* [[Union vs Merge]]
 * [[시간표현 비교표]]
-* [[duration]]
+* [[Interval]]
 
+* [[duration]]
+* [[Union vs Merge]]
 ***
 
 ### 📟 커밋 메세지용 영어 표현
