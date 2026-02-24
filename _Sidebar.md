@@ -35,7 +35,15 @@
 * [[commit history print]]
 * [[git cleaning]]
 
+
+***
+
+### 🚀내가 만든 자동화
+* [[Git 커밋 수정 및 강제 푸시 자동화 (gpf)]]
+
 ***
 
 ### 🗔 CLI Utility 사용법
 * [[pandoc 사용법]]
+
+***
