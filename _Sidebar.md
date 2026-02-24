@@ -25,6 +25,7 @@
 
 ### 🐱 git 용어 사전
 * [[gitignore]]
+* [[폴더/파일명 Naming Convention]]
 
 
 ***
