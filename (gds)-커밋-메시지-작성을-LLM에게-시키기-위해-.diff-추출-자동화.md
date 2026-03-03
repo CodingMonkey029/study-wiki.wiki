@@ -16,6 +16,7 @@
 ### 2. 설정 방법 (PowerShell Profile)
 
 1. **프로필 열기:**
+
 ```powershell
 notepad $PROFILE
 
@@ -23,6 +24,7 @@ notepad $PROFILE
 
 
 2. **아래 함수 복사/붙여넣기:**
+
 ```powershell
 function gds {
     # 1. 스테이징된 파일 목록 가져오기
