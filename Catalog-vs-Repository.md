@@ -1,4 +1,6 @@
 # CATALOG v.s. REPOSITORY
+
+```yaml
 - TERM: Catalog — 무엇이 가능한지 정의하는 규격·목록 집합
   USE: 생성·검증 전에 허용 범위와 타입을 고정해야 할 때
   AVOID: *실제 값·상태를 넣지 말 것*(정의와 결과 혼합 금지)
@@ -10,6 +12,7 @@
   AVOID: 정의·스키마를 넣지 말 것(역할 혼합으로 의미 붕괴)
   BOUNDARY: Catalog vs 정의 목록; Database vs 물리 저장 엔진
   CASE: 하루치 Event Instance와 DOSE_INSTANCE_TABLE을 저장
+```
 
 ```pqsql
 ┌──────────────────────────────┐
